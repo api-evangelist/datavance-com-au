@@ -64,13 +64,111 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-DataVance is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+DataVance is an Australian company (ABN 16 787 418 307) that builds data-automation APIs for Australian business documents and identifiers. Its products cover supplier invoice extraction and AP automation (DVAP), invoice fraud screening, duplicate invoice checks, 2- and 3-way purchase order matching, receipt and expense extraction (DVEX), Peppol PINT A-NZ e-invoice validation and participant lookup (DVEI), and ABN/ACN validation against the Australian Business Register (DVTX). All products share one account and one bearer API key, each has a free plan, and paid plans are priced in AUD.
 
-**Areas:** Company
+**Areas:** Company · Invoices · Accounts Payable · Receipts · Expenses · E-Invoicing · Peppol · ABN Validation · Fraud Detection · Australia
 
 ## DataVance on APIs.io
 
 Everything profiled for DataVance is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/datavance-com-au/](https://apis.io/providers/datavance-com-au/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [DataVance Approvals API](https://apis.io/apis/datavance-com-au/datavance-com-au-approvals-api/) — Approval steps in order; large invoices need at least two approvers.
+- [DataVance e-Invoice Validation API](https://apis.io/apis/datavance-com-au/datavance-com-au-e-invoice-validation-api/) — Validate UBL e-invoices against the official PINT A-NZ rules and inspect the rule catalogue.
+- [DataVance ERP Export API](https://apis.io/apis/datavance-com-au/datavance-com-au-erp-export-api/) — Export an invoice in the field layout of SAP, NetSuite, Xero, Dynamics, Oracle, QuickBooks, MYOB or Sage, as JSON, CSV or XML.
+- [DataVance Peppol Participant Lookup API](https://apis.io/apis/datavance-com-au/datavance-com-au-peppol-participant-lookup-api/) — Check whether an ABN, NZBN or participant id can receive e-invoices on the Peppol network.
+- [DataVance Purchase Orders & Receipts API](https://apis.io/apis/datavance-com-au/datavance-com-au-purchase-orders-receipts-api/) — Register POs and goods receipts, so invoices that name a PO are matched line by line.
+- [DataVance Receipts API](https://apis.io/apis/datavance-com-au/datavance-com-au-receipts-api/) — Australian receipts to structured data: merchant, ABN, GST, totals, card last-4, category — plus ABN register and tax-invoice checks for GST claims.
+- [DataVance Tax Validation API](https://apis.io/apis/datavance-com-au/datavance-com-au-tax-validation-api/) — ABN, ACN, ARBN and ARSN validation: local checksums always, register enrichment (status, GST, name match, status on a date, linked ABN, name search) when…
+- [DataVance Usage & Metrics API](https://apis.io/apis/datavance-com-au/datavance-com-au-usage-metrics-api/) — Your call counts and invoice statistics, and the published accuracy benchmarks.
+- [DataVance Vendors API](https://apis.io/apis/datavance-com-au/datavance-com-au-vendors-api/) — Register trusted suppliers (ABN, bank details) so the first invoice can't set the baseline the fraud checks compare against.
+- [DataVance Webhooks API](https://apis.io/apis/datavance-com-au/datavance-com-au-webhooks-api/) — Signed event deliveries to your own address, retried when it doesn't answer.
+- [DataVance Invoices API](https://apis.io/apis/datavance-com-au/datavance-com-au-invoices-api/) — Catch duplicate supplier invoices before payment — re-sent, re-scanned or re-keyed copies — with evidence and your own reference from the first time.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Datavance Com Au Webhooks](https://apis.io/asyncapis/datavance-com-au/datavance-com-au-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [DataVance Agentic Access](https://apis.io/agentic-access/datavance-com-au/datavance-com-au-agentic-access/)
+
+#### JSON Schema (19)
+
+The data models the API reads and writes.
+
+- [AbnSearchResponse](https://apis.io/schemas/datavance-com-au/datavance-com-au-abn-search-response/)
+- [AbnValidateResponse](https://apis.io/schemas/datavance-com-au/datavance-com-au-abn-validate-response/)
+- [AcnValidateResponse](https://apis.io/schemas/datavance-com-au/datavance-com-au-acn-validate-response/)
+- [DeleteDuplicateFingerprintResult](https://apis.io/schemas/datavance-com-au/datavance-com-au-delete-duplicate-fingerprint-result/)
+- [DuplicateCheckResult](https://apis.io/schemas/datavance-com-au/datavance-com-au-duplicate-check-result/)
+- [ErrorResponse](https://apis.io/schemas/datavance-com-au/datavance-com-au-error-response/)
+- [FraudCheckResult](https://apis.io/schemas/datavance-com-au/datavance-com-au-fraud-check-result/)
+- [GetInvoiceResult](https://apis.io/schemas/datavance-com-au/datavance-com-au-get-invoice-result/)
+- [GetPublishedAccuracyResult](https://apis.io/schemas/datavance-com-au/datavance-com-au-get-published-accuracy-result/)
+- [ListDuplicateFingerprintsResult](https://apis.io/schemas/datavance-com-au/datavance-com-au-list-duplicate-fingerprints-result/)
+- [ListInvoicesResult](https://apis.io/schemas/datavance-com-au/datavance-com-au-list-invoices-result/)
+- [MatchInvoiceToPurchaseOrderResult](https://apis.io/schemas/datavance-com-au/datavance-com-au-match-invoice-to-purchase-order-result/)
+- [ParticipantLookup](https://apis.io/schemas/datavance-com-au/datavance-com-au-participant-lookup/)
+- [ProcessInvoiceResult](https://apis.io/schemas/datavance-com-au/datavance-com-au-process-invoice-result/)
+- [ProcessReceiptResult](https://apis.io/schemas/datavance-com-au/datavance-com-au-process-receipt-result/)
+- [RegisterVendorResult](https://apis.io/schemas/datavance-com-au/datavance-com-au-register-vendor-result/)
+- [RuleCatalogue](https://apis.io/schemas/datavance-com-au/datavance-com-au-rule-catalogue/)
+- [ValidateInvoiceResult](https://apis.io/schemas/datavance-com-au/datavance-com-au-validate-invoice-result/)
+- [ValidationReport](https://apis.io/schemas/datavance-com-au/datavance-com-au-validation-report/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Datavance Com Au Context](https://apis.io/jsonld/datavance-com-au/datavance-com-au-context/)
+
+#### Overlays (7)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [DataVance Dvap Duplicate Check Overlay](https://apis.io/overlays/datavance-com-au/datavance-com-au-dvap-duplicate-check-overlay/)
+- [DataVance Dvap Fraud Screen Overlay](https://apis.io/overlays/datavance-com-au/datavance-com-au-dvap-fraud-screen-overlay/)
+- [DataVance Dvap Overlay](https://apis.io/overlays/datavance-com-au/datavance-com-au-dvap-overlay/)
+- [DataVance Dvap Po Match Overlay](https://apis.io/overlays/datavance-com-au/datavance-com-au-dvap-po-match-overlay/)
+- [DataVance Dvei Overlay](https://apis.io/overlays/datavance-com-au/datavance-com-au-dvei-overlay/)
+- [DataVance Dvex Overlay](https://apis.io/overlays/datavance-com-au/datavance-com-au-dvex-overlay/)
+- [DataVance Dvtx Overlay](https://apis.io/overlays/datavance-com-au/datavance-com-au-dvtx-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [DataVance API Rules](https://apis.io/rules/datavance-com-au/datavance-com-au-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [DataVance Authentication](https://apis.io/security/datavance-com-au/datavance-com-au-authentication/)
+- [DataVance Domain Security](https://apis.io/security/datavance-com-au/datavance-com-au-domain-security/)
+- [DataVance Vulnerability Disclosure](https://apis.io/security/datavance-com-au/datavance-com-au-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [DataVance Plans Pricing](https://apis.io/plans/datavance-com-au/datavance-com-au-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [DataVance Rate Limits](https://apis.io/rate-limits/datavance-com-au/datavance-com-au-rate-limits/)
 
 ## Where to find this API
 
@@ -78,10 +176,63 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://datavance.com.au)
 - [Documentation](https://datavance.com.au/docs)
+- [Getting started](https://datavance.com.au/docs)
+- [API reference](https://datavance.com.au/docs/api/dvtx)
+- [Pricing](https://datavance.com.au/pricing)
+- [Sign up](https://datavance.com.au/signup)
+- [Changelog](https://datavance.com.au/changelog)
+- [Blog](https://datavance.com.au/guides)
+- [Security](https://datavance.com.au/security)
+- [Terms of service](https://datavance.com.au/legal/terms)
+- [Privacy policy](https://datavance.com.au/legal/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/datavance-com-au/](https://apis.io/providers/datavance-com-au/).
+**Kin Score 72.9** — exemplar · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 89.3 |
+| Contract quality | 71.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 68.6 |
+| Developer ergonomics | 68.3 |
+| Access clarity | 59.1 |
+
+**Agent readiness 49.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/datavance-com-au/](https://apis.io/providers/datavance-com-au/).
 
 ## How this profile is made
 
